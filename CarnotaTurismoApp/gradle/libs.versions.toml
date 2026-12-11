@@ -13,7 +13,7 @@ constraintlayout = "2.2.2"
 navigationFragmentKtx = "2.10.2"
 navigationUiKtx = "2.10.2"
 room = "2.8.5"
-ktlint = "14.2.0"
+ktlint = "15.0.0"
 dokka = "2.3.0"
 
 [libraries]
